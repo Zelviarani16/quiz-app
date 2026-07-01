@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+/* Custom Color Palette - Quiz App */
+:root {
+  --background: #0D1117;
+  --background-card: #161B22;
+  --border: #21262D;
+  --accent: #2DD4BF;
+  --correct: #4ADE80;
+  --correct-bg: rgba(74, 222, 128, 0.15);
+  --wrong: #F87171;
+  --wrong-bg: rgba(248, 113, 113, 0.15);
+  --text-primary: #C9D1D9;
+  --text-muted: #6B7280;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-card: var(--background-card);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-correct: var(--correct);
+  --color-correct-bg: var(--correct-bg);
+  --color-wrong: var(--wrong);
+  --color-wrong-bg: var(--wrong-bg);
+  --color-text-primary: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Selection color */
+::selection {
+  background: var(--accent);
+  color: var(--background);
+}
